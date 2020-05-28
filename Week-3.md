@@ -1,10 +1,10 @@
-# Naam1
+# Noah
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Er was nog geen vorige stand-up
 **Wat ga je vandaag doen?**
-
+Aan de documentatie werken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 
 # Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
