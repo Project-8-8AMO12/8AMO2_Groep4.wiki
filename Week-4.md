@@ -21,3 +21,4 @@ mijn branch uitgebreidt.
 **Wat ga je vandaag doen?**
 de contact page maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+en verwacht geen problemen
