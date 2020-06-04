@@ -6,13 +6,13 @@ meer over Laravel uitzoeken en leren
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
 
-# Naam2 
+# Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb de master template en de homepage aangemaakt.
 **Wat ga je vandaag doen?**
-
+Ik ga de master template en de homepage maken, ook heb ik gelijk de pagecontroller met routes aangemaakt.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen opstakels en of problemen.
 
 # Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
