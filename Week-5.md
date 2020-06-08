@@ -8,7 +8,7 @@ Ik ga werken aan het login systeem en de pagina's daarvan, daarna ga ik kijken o
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee ik verwacht geen problemen met dit, wel ga ik moeten opzoeken hoe ik de rechten kan instellen.
 
-## Naam2 
+## Noah Elstgeest 
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb mijn kennis van Laravel vergroot.
 **Wat ga je vandaag doen?**
