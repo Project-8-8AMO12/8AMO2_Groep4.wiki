@@ -1,12 +1,12 @@
 # Maandag
 
-## Naam1
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb sinds de vorige stand-up de controllers aangemaakt voor de users, artikelen en vragen. Daarnaast heb ik ook de migrations en models aangemaakt voor de database. Ook heb ik een Artisan command geschreven die het makkelijker maakt om een database aan te maken. Ook heb ik de master template en homepage aangemaakt.
 **Wat ga je vandaag doen?**
-
+Ik ga werken aan het login systeem en de pagina's daarvan, daarna ga ik kijken of ik ook de beheerder accounts functionaliteiten kan aanmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee ik verwacht geen problemen met dit, wel ga ik moeten opzoeken hoe ik de rechten kan instellen.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
