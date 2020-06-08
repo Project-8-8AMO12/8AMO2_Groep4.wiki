@@ -10,11 +10,11 @@ Nee ik verwacht geen problemen met dit, wel ga ik moeten opzoeken hoe ik de rech
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb mijn kennis van Laravel vergroot.
 **Wat ga je vandaag doen?**
-
+Ik ga vandaag weer mijn kennis vergroten en beginnen aan de about page.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels/problemen.
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
