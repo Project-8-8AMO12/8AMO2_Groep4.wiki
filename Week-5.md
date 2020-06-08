@@ -16,13 +16,13 @@ Ik ga vandaag weer mijn kennis vergroten en beginnen aan de about page.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels/problemen.
 
-## Naam3
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+bezig geweest met de contact page te maken
 **Wat ga je vandaag doen?**
-
+verder werken met de contact page
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+verwacht geen obstakels
 
 # Donderdag
 
