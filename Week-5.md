@@ -26,13 +26,13 @@ verwacht geen obstakels
 
 # Donderdag
 
-## Naam1
+## Noah
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan about page en mijn kennis over laravel vergroot
 **Wat ga je vandaag doen?**
-
+Verder gaan aan about page en het hopelijk vandaag afmaken, anders maak ik het in het weekend af en begin ik ook gelijk aan de cursussen page
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ik verwacht geen obstakels
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
