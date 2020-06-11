@@ -42,9 +42,10 @@ Ik ga mijn team helpen met enige obstakels waar ze misschien tegen aan lopen, ve
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee ik verwacht geen problemen met dit.
 
-## Naam3
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+front end van een contact pagina gedaan, en het project op een andere pc gezet vanwege dat mijn laptop corrupted sql install heeft.
 **Wat ga je vandaag doen?**
-
+beginnen met backend van de contact page
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+verwacht geen obstakels, maar door de corrupted sql install liep ik wel achter.
