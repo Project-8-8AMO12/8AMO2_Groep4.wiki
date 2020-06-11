@@ -34,13 +34,13 @@ Verder gaan aan about page en het hopelijk vandaag afmaken, anders maak ik het i
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels
 
-## Naam2 
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb sinds de vorige stand-up het login systeem met registratie systeem gemaakt. Daarna heb ik het gelijk zo gemaakt dat je ook de users kan veranderen en verwijderen uit de database en dus ook van de website.
 **Wat ga je vandaag doen?**
-
+Ik ga mijn team helpen met enige obstakels waar ze misschien tegen aan lopen, verder ga ik kijken of ik zelf nog verder kan werken aan pagina's die aangemaakt moeten worden. Ook heb ik een nieuwe issue aangemaakt voor de admin panel.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee ik verwacht geen problemen met dit.
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
