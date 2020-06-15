@@ -8,13 +8,13 @@ Verder werken aan de cursus page
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen problemen
 
-## Naam
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb een begin gemaakt aan admin panel pagina, hier kun je de content van de frontend pagina's aanpassen.
 **Wat ga je vandaag doen?**
-
+De admin panel verder maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
