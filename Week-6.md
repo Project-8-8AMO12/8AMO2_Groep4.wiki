@@ -31,13 +31,13 @@ IK heb verder gewerkt aan de cursus pagina front-end
 Ik ga dat afmaken en daarna ga ik de presentatie bespreken met mijn groep
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels
-## Naam
+## Christiaan van Haasteren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb sinds de vorige stand-up de Adminpanel, Middleware verificatie, Homepage redisign en ervoor gezorgt dat je de homepage en about page kan aanpassen via de adminpanel. Ook heb ik een git conflict gefixt.
 **Wat ga je vandaag doen?**
-
+Verder werken aan de backend van de applicatie en ervoor zorgen dat de about page er beter uitziet.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee ik verwacht geen problemen.
 ## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
 de activiteiten pagina afgemaakt en een navigatie met vue gemaakt.
