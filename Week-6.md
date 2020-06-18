@@ -15,13 +15,13 @@ Ik heb een begin gemaakt aan admin panel pagina, hier kun je de content van de f
 De admin panel verder maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+heb de contact page afgemaakt, begonnen met de activiteiten pagina
 **Wat ga je vandaag doen?**
-
+de acitiviteiten pagina afmaken en een navigatie toevoegen aan de website
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nope
 # Donderdag
 
 ## Noah Elstgeest
@@ -38,9 +38,10 @@ Ik verwacht geen obstakels
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+de activiteiten pagina afgemaakt en een navigatie met vue gemaakt.
 **Wat ga je vandaag doen?**
-
+de styling van de frontend gaan veranderen zodat het meer toepast op het project.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+no
