@@ -14,9 +14,12 @@ Wij hebben op maandag ons werk gepresenteerd en te horen gekregen dat we goed op
 Ik ga aan een nieuwe pagina beginnen en daar de backend code voor het veranderen schrijven
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Tim Blommestijn
 **Wat heb je sinds de vorige stand-up gedaan?**
+op maandag het werk gepresenteerd en feedback gekregen en verwerkt
+
 
 **Wat ga je vandaag doen?**
-
+feedback doornemen en de taken doornemen en aan de nieuwe pagina's beginnen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
